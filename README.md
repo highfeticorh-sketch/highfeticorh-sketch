@@ -22,6 +22,22 @@
 - 🤖 Interested in Artificial Intelligence
 - 🎌 Interested in Japanese culture
 - 🌸 Learning Japanese
+---
+
+## 💻 My Tech Journey
+
+### 🌱 Currently Learning
+
+![Python](https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### 🛠️ Exploring
+
+![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white)
+
+*Every expert was once a beginner.* 🌸
+  
 
 ## 🎧 My Interests
 
