@@ -1,16 +1,59 @@
-## Hi there 👋
 
-<!--
-**highfeticorh-sketch/highfeticorh-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🌸 DOWNsakura | 桜
 
-Here are some ideas to get you started:
+### 桜が舞う季節に、自分だけの物語を。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Writing my future, one line of code at a time.*
+
+🇯🇵 Japan · 🌸 Sakura · 🎌 Anime · 💻 Technology
+
+---
+
+## 🌸 About Me
+
+- 🎓 Computer Science Student
+- 💻 Learning Python & Java
+- 🤖 Interested in Artificial Intelligence
+- 🎌 Interested in Japanese culture
+- 🌸 Learning Japanese
+
+## 🎧 My Interests
+
+- Anime & Japanese music
+- Tokyo's neon nights
+- Apple & futuristic technology
+- Programming and AI
+
+## 🚀 Currently Learning
+
+- Python
+- Java
+- Git & GitHub
+- Artificial Intelligence
+- Japanese Language
+
+## 🌸 My Dream
+
+いつか日本で暮らし、自分の夢を実現する。
+
+*Someday, I'll make my dreams come true in Japan.*
+
+---
+
+## 🌙 Favorite Quote
+
+「人生は一度きり。自分らしく生きよう。」
+
+*Life is once. Live it your own way.*
+
+---
+
+<div align="center">
+
+### 🌸 ありがとう！
+
+**DOWNsakura © 2026**
+
+*Made with ❤️ and a little bit of sakura.*
+
+</div>
