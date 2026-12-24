@@ -1,4 +1,7 @@
-
+<div align="center">
+  <img src="./sakura-banner.png" width="100%">
+</div>
+<br>
 # 🌸 DOWNsakura | 桜
 
 ### 桜が舞う季節に、自分だけの物語を。
