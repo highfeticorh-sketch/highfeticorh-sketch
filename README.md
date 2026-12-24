@@ -13,13 +13,6 @@
   🇯🇵 Japan · 🌸 Sakura · 🎌 Anime · 💻 Technology
 </p>
 
-
-### 桜が舞う季節に、自分だけの物語を。
-
-*Writing my future, one line of code at a time.*
-
-🇯🇵 Japan · 🌸 Sakura · 🎌 Anime · 💻 Technology
-
 ---
 
 ## 🌸 About Me
