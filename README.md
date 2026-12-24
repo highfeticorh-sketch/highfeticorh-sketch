@@ -2,7 +2,17 @@
   <img src="./sakura-banner.png" width="100%">
 </div>
 <br>
-# 🌸 DOWNsakura | 桜
+
+<h1 align="center">🌸 DOWNsakura | 桜</h1>
+
+<p align="center">
+  <strong>桜が舞う季節に、自分だけの物語を。</strong>
+</p>
+
+<p align="center">
+  🇯🇵 Japan · 🌸 Sakura · 🎌 Anime · 💻 Technology
+</p>
+
 
 ### 桜が舞う季節に、自分だけの物語を。
 
