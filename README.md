@@ -39,6 +39,19 @@
 *Every expert was once a beginner.* 🌸
   
 
+
+---
+
+## 🌸 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=highfeticorh-sketch&show_icons=true&hide_border=true&bg_color=0D0B18&title_color=F4A7C7&text_color=E8DCEC&icon_color=E7A3C7" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=highfeticorh-sketch&layout=compact&hide_border=true&bg_color=0D0B18&title_color=F4A7C7&text_color=E8DCEC" height="165" />
+</p>
+
+
+
+
 ## 🎧 My Interests
 
 - Anime & Japanese music
